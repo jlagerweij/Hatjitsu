@@ -24,7 +24,7 @@
     "method-override": "3.0.0",
     "morgan": "1.12.1",
     "socket.io": "4.8.4",
-    "underscore": "1.13.8"
+    "underscore": "1.13.9"
   },
   "devDependencies": {
     "socket.io-client": "4.8.4"
